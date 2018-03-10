@@ -19,7 +19,7 @@ after that:setup of concourse following this tutorial: https://concoursetutorial
 until 15:30: first helloworld tasks & piplines<br />
 after 16:30: hacking - trying out different things (Git, Artifactory & Slack integration)<br />
 
-##Lessons Learned
+## Lessons Learned
 F*** Postgressql - really makes the setup hard (Concourse-Up as alternative)<br />
 Have patience - You will need some time to get used to it<br />
 You need worker to execute tasks (not part of the tutorial)<br />
